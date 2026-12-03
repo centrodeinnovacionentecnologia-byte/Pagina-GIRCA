@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" width="440" height="440">
+  <defs>
+    <linearGradient id="d1_emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="d1_bronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="d1_titanium" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="d1_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    
+  </defs>
+
+  <!-- Outer calibrated precision ring (open at upper-right for dynamic flow) -->
+  <path d="M 332 96 A 164 164 0 1 0 368 292" fill="none" stroke="url(#d1_titanium)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 332 96 A 164 164 0 1 0 368 292" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="2 24" opacity="0.35"/>
+
+  <!-- Back tilted gyroscope orbit (Bronze) -->
+  <g transform="translate(220, 220) rotate(-32)">
+    <ellipse cx="0" cy="0" rx="144" ry="62" fill="none" stroke="url(#d1_bronze)" stroke-width="9"/>
+    <ellipse cx="0" cy="0" rx="144" ry="62" fill="none" stroke="#fef3c7" stroke-width="1.5" opacity="0.45"/>
+  </g>
+
+  <!-- Front tilted gyroscope orbit (Emerald) -->
+  <g transform="translate(220, 220) rotate(32)">
+    <ellipse cx="0" cy="0" rx="144" ry="62" fill="none" stroke="url(#d1_emerald)" stroke-width="9"/>
+    <ellipse cx="0" cy="0" rx="144" ry="62" fill="none" stroke="#a7f3d0" stroke-width="1.5" opacity="0.45"/>
+  </g>
+
+  <!-- Central articulated precision mechanism (faceted metallic links) -->
+  <g>
+    <!-- Lower Link -->
+    <path d="M 164 294 L 204 196 L 230 206 L 190 304 Z" fill="url(#d1_titanium)" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="181" y1="286" x2="213" y2="208" stroke="url(#d1_emerald)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Upper Link extending cleanly toward ring opening -->
+    <path d="M 208 192 L 296 138 L 310 160 L 222 214 Z" fill="url(#d1_titanium)" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="222" y1="198" x2="294" y2="154" stroke="url(#d1_bronze)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Precision Optical End-Effector -->
+    <path d="M 304 134 L 336 116 L 342 126 L 314 146 Z" fill="url(#d1_dark)" stroke="url(#d1_titanium)" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 308 158 L 344 158 L 344 147 L 312 149 Z" fill="url(#d1_dark)" stroke="url(#d1_titanium)" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="354" cy="136" r="9" fill="url(#d1_emerald)"/>
+    <circle cx="354" cy="136" r="4" fill="#ecfdf5"/>
+
+    <!-- Concentric Multi-layer Joints -->
+    <circle cx="177" cy="298" r="20" fill="url(#d1_dark)" stroke="url(#d1_bronze)" stroke-width="3.5"/>
+    <circle cx="177" cy="298" r="8" fill="url(#d1_emerald)"/>
+
+    <circle cx="216" cy="202" r="22" fill="url(#d1_dark)" stroke="url(#d1_emerald)" stroke-width="4"/>
+    <circle cx="216" cy="202" r="9" fill="url(#d1_bronze)"/>
+
+    <circle cx="303" cy="149" r="14" fill="url(#d1_dark)" stroke="url(#d1_bronze)" stroke-width="3"/>
+    <circle cx="303" cy="149" r="5" fill="url(#d1_emerald)"/>
+  </g>
+</svg>
